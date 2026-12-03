@@ -10,10 +10,21 @@
    "stars": 11,
    "url": "https://github.com/markchweya/ibia",
    "homepage": null,
-   "updated": "2026-11-25",
+   "updated": "2026-12-02",
    "topics": [
     "ibia"
    ]
+  },
+  {
+   "name": "sdmx-data-mcp",
+   "description": "MCP server that discovers and retrieves official statistics from SDMX services, built on pysdmx",
+   "language": "Python",
+   "color": "#3572A5",
+   "stars": 2,
+   "url": "https://github.com/markchweya/sdmx-data-mcp",
+   "homepage": null,
+   "updated": "2026-08-11",
+   "topics": []
   },
   {
    "name": "OngeaLabs",
@@ -42,17 +53,6 @@
    "url": "https://github.com/markchweya/YTGame",
    "homepage": null,
    "updated": "2026-09-06",
-   "topics": []
-  },
-  {
-   "name": "sdmx-data-mcp",
-   "description": "MCP server that discovers and retrieves official statistics from SDMX services, built on pysdmx",
-   "language": "Python",
-   "color": "#3572A5",
-   "stars": 1,
-   "url": "https://github.com/markchweya/sdmx-data-mcp",
-   "homepage": null,
-   "updated": "2026-08-11",
    "topics": []
   },
   {
@@ -872,7 +872,7 @@
    "stars": 0,
    "url": "https://github.com/markchweya/markchweya",
    "homepage": "https://github.com/markchweya",
-   "updated": "2026-12-01",
+   "updated": "2026-12-03",
    "topics": [
     "config",
     "github-config"
