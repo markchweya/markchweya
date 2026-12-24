@@ -111,6 +111,17 @@
    "topics": []
   },
   {
+   "name": "santaexplained",
+   "description": null,
+   "language": "JavaScript",
+   "color": "#f1e05a",
+   "stars": 0,
+   "url": "https://github.com/markchweya/santaexplained",
+   "homepage": null,
+   "updated": "2026-12-24",
+   "topics": []
+  },
+  {
    "name": "air-swipe",
    "description": "Control Windows by swiping your hand in front of the webcam: open apps, close windows, switch tabs, play music.",
    "language": "Python",
@@ -872,7 +883,7 @@
    "stars": 0,
    "url": "https://github.com/markchweya/markchweya",
    "homepage": "https://github.com/markchweya",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "topics": [
     "config",
     "github-config"
@@ -1140,17 +1151,6 @@
    "url": "https://github.com/markchweya/Coffee-project",
    "homepage": null,
    "updated": "2023-04-06",
-   "topics": []
-  },
-  {
-   "name": "AAKENYA-quiz-page",
-   "description": null,
-   "language": null,
-   "color": null,
-   "stars": 0,
-   "url": "https://github.com/markchweya/AAKENYA-quiz-page",
-   "homepage": null,
-   "updated": "2023-04-03",
    "topics": []
   }
  ]
