@@ -113,12 +113,12 @@
   {
    "name": "santaexplained",
    "description": null,
-   "language": "JavaScript",
-   "color": "#f1e05a",
+   "language": "TypeScript",
+   "color": "#3178c6",
    "stars": 0,
    "url": "https://github.com/markchweya/santaexplained",
    "homepage": null,
-   "updated": "2026-12-24",
+   "updated": "2027-01-02",
    "topics": []
   },
   {
@@ -883,7 +883,7 @@
    "stars": 0,
    "url": "https://github.com/markchweya/markchweya",
    "homepage": "https://github.com/markchweya",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "topics": [
     "config",
     "github-config"
